@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://open-tv-apk.github.io/opentv-apk/sitemap.xml
